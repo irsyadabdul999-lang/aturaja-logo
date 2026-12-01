@@ -1,0 +1,15 @@
+[master (root-commit) 6d44c22] Add aturaja logo assets
+ 13 files changed, 31 insertions(+)
+ create mode 100644 app-icon.svg
+ create mode 100644 apple-touch-icon-180.png
+ create mode 100644 favicon-16.png
+ create mode 100644 favicon-32.png
+ create mode 100644 favicon-48.png
+ create mode 100644 favicon.ico
+ create mode 100644 favicon.svg
+ create mode 100644 icon-192.png
+ create mode 100644 icon-512.png
+ create mode 100644 icon-maskable-512.png
+ create mode 100644 logo-mark-dark.svg
+ create mode 100644 logo-mark-mono.svg
+ create mode 100644 logo-mark.svg

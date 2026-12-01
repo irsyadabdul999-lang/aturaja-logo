@@ -1,0 +1,7 @@
+/usr/bin/gh
+github.com
+  ✓ Logged in to github.com account alharitsirsyad-max (keyring)
+  - Active account: true
+  - Git operations protocol: ssh
+  - Token: gho_************************************
+  - Token scopes: 'admin:public_key', 'gist', 'read:org', 'repo'
